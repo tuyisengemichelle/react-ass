@@ -1,5 +1,5 @@
 import './App.css';
-import Home from './react-assesment/Home';
+import Home from './/Home';
 import{BrowserRouter as Router, Routes,Route} from 'react-router-dom';
 
 function App() {

@@ -1,11 +1,11 @@
 import React from "react";
-import axios from "axios";
-function Home() {
-    return(
-        <div className="bg-black-500 text-white flex items-center justify-center">
-            <h1>Welcome to CSAMZ: Santo Antonio Maria Zaccaria</h1>
-        </div>
-    )
 
+function Home(){
+    return(
+    <div className="bg-pink-200 h-xl w-full flex justify-center items-center">
+                    <h1> welcome to santo antonio maria zaccaria</h1>
+                </div>
+    );
 }
+
 export default Home;
