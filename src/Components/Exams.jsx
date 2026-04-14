@@ -1,8 +1,22 @@
-// Exams.js
-import React from "react";
+import React, { useState } from "react";
 
 function Exams() {
-  return <h2>Here are the Exams</h2>;
+  const [name, setName] = useState("");
+
+  return (
+    <div>
+      <h2>Enter your name</h2>
+
+      <input
+        type="text"
+        placeholder="Type your name..."
+        value={name}
+        onChange={(e) => setName(e.target.value)}
+      />
+
+      <p>{name}</p>
+    </div>
+  );
 }
 
 export default Exams;
