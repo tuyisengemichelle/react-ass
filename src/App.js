@@ -8,16 +8,15 @@ import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-gray-100">
+      <div className="min-h-screen bg-white-100">
 
     
-        <nav className="bg-blue-600 text-white flex gap-6 p-4 shadow-md">
-          <Link className="hover:text-gray-200" to="/">HOME</Link>
-          <Link className="hover:text-gray-200" to="/Modules">MODULES</Link>
-          <Link className="hover:text-gray-200" to="/Exams">EXAMS</Link>
-          <Link className="hover:text-gray-200" to="/AboutUs">ABOUT US</Link>
-        </nav>
-
+       <nav className="bg-black text-white flex items-center justify-center gap-8 p-4 shadow-md">
+  <Link className="hover:text-gray-300 px-3 py-1 bg-red-400 rounded" to="/">HOME</Link>
+  <Link className="hover:text-gray-300 px-3 py-1 bg-red-400 rounded" to="/Modules">MODULES</Link>
+  <Link className="hover:text-gray-300 px-3 py-1 bg-red-400 rounded" to="/Exams">EXAMS</Link>
+  <Link className="hover:text-gray-300 px-3 py-1 bg-red-400 rounded" to="/AboutUs">ABOUT US</Link>
+</nav>
       
         <div className="p-6">
           <Routes>
