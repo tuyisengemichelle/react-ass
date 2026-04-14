@@ -11,10 +11,10 @@ function App() {
     <BrowserRouter>
 
       {/* Navigation */}
-      <Link to="/Home" className="bg-gray-200 p-4 rounded mb-6 flex gap-4 justify-center">Home</Link>
-      <Link to="/Modules">Modules</Link>
-      <Link to="/Exams">Exams</Link>
-      <Link to="/AboutUs">AboutUs</Link>
+      <Link to="/Home" className="bg-pink-200 p-2 m-1 hover-green">Home</Link>
+      <Link to="/Modules" className=" bg-pink-200 p-2 m-1">Modules</Link>
+      <Link to="/Exams"  className=" bg-pink-200 p-2" m-1>Exams</Link>
+      <Link to="/AboutUs"  className=" bg-pink-200 p-2 m-1 " >AboutUs</Link>
 
       {/* Routes */}
       <Routes>
