@@ -2,19 +2,11 @@ import { Link } from "react-router-dom";
 
 function NavBar() {
   return (
-    <nav className="bg-gray-800 p-4">
-      <Link to="/" className="text-white mr-4">
-        <label>Home</label>
-      </Link>
-      <Link to="/Modules" className="text-white mr-4">
-        <label>Modules</label>
-      </Link>
-      <Link to="/Exams" className="text-white mr-4">
-        <label>Exams</label>
-      </Link>
-      <Link to="/About" className="text-white">
-        <label>About</label>
-      </Link>
+    <nav className="bg-black p-4 flex justify-center">
+      <Link to="/" className="bg-orange-300 text-white mr-4 px-6 py-3 hover:bg-green-500 text-lg font-bold"> Home</Link>
+      <Link to="/Modules" className="bg-orange-300 text-white mr-4 px-6 py-3 hover:bg-green-500 text-lg font-bold" >Modules </Link>
+      <Link to="/Exams" className="bg-orange-300 text-white mr-4 px-6 py-3 hover:bg-green-500 text-lg font-bold" > Exams</Link>
+      <Link to="/About"  className="bg-orange-300 text-white px-6 py-3 hover:bg-green-500 text-lg font-bold">About </Link>
     </nav>
   );
 }
