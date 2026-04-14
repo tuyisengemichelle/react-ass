@@ -7,10 +7,10 @@ function Exams(){
     }
     return(
         <div>
-            <h1>Exam Page</h1>
-            <h2>Enter your name:</h2>
-            <input type="text" value={name} onChange={handleChange} />
-            <p>My Name Is:{name}</p>
+            <h1 className="text-lg m-10 font-bold">Exam Page</h1>
+            <h2 className="text-md m-10">Enter your name:</h2>
+            <input type="text" name="name" onChange={handleChange} value={name}  className="border-2 m-10 py-2 px-10 border-blue-300"/>
+            <p className="text-lg m-10 font-bold">My Name Is:  {name}</p>
         </div>
     );
 }
