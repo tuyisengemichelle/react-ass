@@ -10,7 +10,7 @@ function App() {
   <Routes>
     <Route path="/" element={<Home/>}/>
   </Routes>
-<Link to ="/" className="bg-pink-300">Home</Link>
+<Link to ="/" className="bg-pink-200">Home</Link>
 </Router>
 
 </nav>
