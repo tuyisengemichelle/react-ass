@@ -9,13 +9,17 @@ import AboutUs from "./pages/AboutUs";
 export default function App() {
   return (
     <Router>
+      <div>
       <Navbar />
+      <div>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/modules" element={<Modules />} />
         <Route path="/exams" element={<Exams />} />
         <Route path="/about" element={<AboutUs />} />
       </Routes>
+      </div>
+      </div>
     </Router>
   );
 }
